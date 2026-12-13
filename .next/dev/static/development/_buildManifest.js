@@ -11,9 +11,6 @@ self.__BUILD_MANIFEST = {
   "/guia": [
     "static/chunks/pages/guia.js"
   ],
-  "/pilotos": [
-    "static/chunks/pages/pilotos.js"
-  ],
   "__rewrites": {
     "afterFiles": [],
     "beforeFiles": [],
